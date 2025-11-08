@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vibe Mock Store</title>
+
+    <!-- Tailwind CDN for quick styling (good for demos / assignments) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Optional: small Tailwind config override for the lime/yellow palette -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              lime: tailwind.colors?.lime || { DEFAULT: '#84cc16' },
+              yellow: tailwind.colors?.yellow || { DEFAULT: '#facc15' }
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-gray-50">
+    <div id="root"></div>
+  </body>
+</html>
